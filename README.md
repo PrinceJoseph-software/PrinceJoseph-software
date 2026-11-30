@@ -1,17 +1,21 @@
-<h2 align="center">Nyobah-Joseph Prince</h2>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Nyobah-Joseph Prince, backend developer. Offline-first Android and web apps, and the backends behind them.">
+</picture>
 
 <p align="center">
-  I build software that keeps working without accounts or a reliable connection:<br>
-  offline-first apps, and the APIs behind them.
+  <a href="https://josephprinceportfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/nyobah-joseph-prince-462716311"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 <p align="center">
-  <b>Backend Lead</b> at LED Technology Networks
-  &nbsp;·&nbsp; <a href="https://josephprinceportfolio.vercel.app">Portfolio</a>
-  &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/nyobah-joseph-prince-462716311">LinkedIn</a>
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,ts,postgres,supabase,kotlin,androidstudio,react,nextjs&perline=10" height="44" alt="Node.js, NestJS, Express, TypeScript, PostgreSQL, Supabase, Kotlin, Android, React, Next.js">
 </p>
 
 <br>
+
+<h3 align="center">Selected work</h3>
+<p align="center"><sub>Both run in your browser. Click a demo to open the code.</sub></p>
 
 <table>
   <tr>
@@ -20,36 +24,31 @@
         <img src="https://github.com/PrinceJoseph-software/meld/raw/main/docs/media/meld-demo.gif" width="100%" alt="Meld demo: one person creates a ranked poll, another votes from a link, goes offline, and the winner is crowned">
       </a>
       <h3>Meld</h3>
-      Group polls and scheduling with ranked-choice voting. No sign-up, and votes queue offline until the connection returns.
-      <br><br>
-      <sub>Kotlin · Jetpack Compose · Room · Firestore rules (tested) · React PWA</sub>
-      <br><br>
-      <a href="https://meld-one.vercel.app"><b>Try it</b></a> &nbsp;·&nbsp;
-      <a href="https://github.com/PrinceJoseph-software/meld">Code</a>
+      <p>Group polls and scheduling with ranked-choice voting. No sign-up. Votes queue offline and sync when the connection returns.</p>
+      <p><sub><code>Kotlin</code> <code>Jetpack Compose</code> <code>Room</code> <code>Firestore rules</code> <code>React PWA</code></sub></p>
+      <p><a href="https://meld-one.vercel.app"><b>Try it →</b></a> &nbsp;&nbsp; <a href="https://github.com/PrinceJoseph-software/meld">Code</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/PrinceJoseph-software/Cadence">
         <img src="https://github.com/PrinceJoseph-software/Cadence/raw/main/docs/media/demo.gif" width="100%" alt="Cadence demo: the landing page, a new message changing the advice, the group view, and importing a Telegram export">
       </a>
       <h3>Cadence</h3>
-      Reads the mood of a chat and suggests how to reply. Analysis runs on your device; nothing is uploaded.
-      <br><br>
-      <sub>TypeScript · Next.js · FastAPI · 119 tests · evaluated on MELD and ESConv</sub>
-      <br><br>
-      <a href="https://cadence-sand-five.vercel.app"><b>Try it</b></a> &nbsp;·&nbsp;
-      <a href="https://github.com/PrinceJoseph-software/Cadence">Code</a>
+      <p>Reads the mood of a chat and suggests how to reply. Analysis runs on your device, so nothing is uploaded.</p>
+      <p><sub><code>TypeScript</code> <code>Next.js</code> <code>FastAPI</code> <code>119 tests</code> <code>MELD · ESConv eval</code></sub></p>
+      <p><a href="https://cadence-sand-five.vercel.app"><b>Try it →</b></a> &nbsp;&nbsp; <a href="https://github.com/PrinceJoseph-software/Cadence">Code</a></p>
     </td>
   </tr>
 </table>
 
-#### Also built
-
-| | |
-|---|---|
-| [**Anchor**](https://github.com/PrinceJoseph-software/anchor) | Android app that interrupts procrastination with a forced choice: focus now, delay with friction, or skip with a reason. Kotlin. |
-| [**Collab Canvas**](https://github.com/PrinceJoseph-software/collab-canvas) | Real-time shared whiteboard: join with a code and draw together live. [Try it](https://collab-canvas.vercel.app). |
-
-#### At work (private repos)
-
-- **University learning management system**: Next.js, Express and Postgres, with Paystack payments. Deployed as a client demo.
-- **Company work-management system**: NestJS API, Postgres with row-level security, offline-capable PWA.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/PrinceJoseph-software/anchor">Anchor</a></b> &nbsp;<sub><code>Kotlin</code> <code>Android</code></sub><br>
+      Interrupts procrastination with a forced choice: focus now, delay with friction, or skip with a reason.
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/PrinceJoseph-software/collab-canvas">Collab Canvas</a></b> &nbsp;<sub><code>TypeScript</code> <code>Realtime</code></sub><br>
+      Shared whiteboard. Join with a code and draw together live. <a href="https://collab-canvas.vercel.app">Try it →</a>
+    </td>
+  </tr>
+</table>
