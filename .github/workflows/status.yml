@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - scripts/status.py
+      - scripts/theme.py
       - .github/workflows/status.yml
 
 permissions:
