@@ -1,14 +1,11 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Nyobah-Joseph Prince, backend developer. Offline-first Android and web apps, and the backends behind them.">
-</picture>
+<img src="assets/header.svg" width="100%" alt="Nyobah-Joseph Prince. Full-stack developer, backend focus. Build till I build no more.">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nyobah-joseph-prince-462716311"><img src="assets/linkedin.svg" height="40" alt="Connect on LinkedIn"></a>
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,ts,postgres,supabase,kotlin,androidstudio,react,nextjs&perline=10" height="44" alt="Node.js, NestJS, Express, TypeScript, PostgreSQL, Supabase, Kotlin, Android, React, Next.js">
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,ts,postgres,supabase,firebase,kotlin,androidstudio,react,nextjs&perline=11" height="44" alt="Node.js, NestJS, Express, TypeScript, PostgreSQL, Supabase, Firebase, Kotlin, Android, React, Next.js">
 </p>
 
 <br>
@@ -51,3 +48,9 @@
     </td>
   </tr>
 </table>
+
+<br>
+
+<a href="https://github.com/PrinceJoseph-software/PrinceJoseph-software/actions/workflows/status.yml">
+  <img src="assets/status.svg" width="100%" alt="Live status of Meld, Cadence and Collab Canvas, checked every 6 hours by GitHub Actions">
+</a>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Nyobah-Joseph Prince. Full-stack developer, backend focus. Build till I build no more.">
+  <style>
+    .name { font: 800 98px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .role { font: 600 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; letter-spacing: 3.5px; }
+    .mono { font: 500 20px ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .note { font: 500 17px ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+  </style>
+  <rect width="1200" height="300" rx="14" fill="#2B3252"/>
+  <text x="64" y="66" class="role" fill="#F7C548">FULL-STACK DEVELOPER <tspan fill="#A9AFC8">·  BACKEND FOCUS</tspan></text>
+  <text x="58" y="164" class="name" fill="#F5F1E8" textLength="1078" lengthAdjust="spacing">Nyobah-Joseph Prince</text>
+  <line x1="64" y1="188" x2="1136" y2="188" stroke="#3A4270" stroke-width="1.5"/>
+  <text x="64" y="222" class="mono" fill="#A9AFC8">&gt;_</text>
+  
+  <clipPath id="c0"><rect x="94" y="198" width="0" height="34">
+    <animate attributeName="width" values="0;348.0;348.0;0;0" keyTimes="0;0.085;0.3033;0.3333;1" dur="13.5s" repeatCount="indefinite"/>
+  </rect></clipPath>
+  <text x="94" y="222" clip-path="url(#c0)" class="mono" fill="#F5F1E8">apps that keep working offline</text>
+  <rect x="94" y="203" width="10" height="24" fill="#F7C548" opacity="0">
+    <animate attributeName="x" values="94;442.0;442.0;94;94" keyTimes="0;0.085;0.3033;0.3333;1" dur="13.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.085;0.3033;0.3333;1" dur="13.5s" repeatCount="indefinite" calcMode="discrete"/>
+  </rect>
+  <clipPath id="c1"><rect x="94" y="198" width="0" height="34">
+    <animate attributeName="width" values="0;0;348.0;348.0;0;0" keyTimes="0;0.3333;0.4183;0.6367;0.6667;1" dur="13.5s" repeatCount="indefinite"/>
+  </rect></clipPath>
+  <text x="94" y="222" clip-path="url(#c1)" class="mono" fill="#F5F1E8">APIs that survive bad networks</text>
+  <rect x="94" y="203" width="10" height="24" fill="#F7C548" opacity="0">
+    <animate attributeName="x" values="94;94;442.0;442.0;94;94" keyTimes="0;0.3333;0.4183;0.6367;0.6667;1" dur="13.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.3333;0.4183;0.6367;0.6667;1" dur="13.5s" repeatCount="indefinite" calcMode="discrete"/>
+  </rect>
+  <clipPath id="c2"><rect x="94" y="198" width="0" height="34">
+    <animate attributeName="width" values="0;0;439.2;439.2;0" keyTimes="0;0.6667;0.7517;0.97;1.0" dur="13.5s" repeatCount="indefinite"/>
+  </rect></clipPath>
+  <text x="94" y="222" clip-path="url(#c2)" class="mono" fill="#F5F1E8">backend lead @ LED Technology Networks</text>
+  <rect x="94" y="203" width="10" height="24" fill="#F7C548" opacity="0">
+    <animate attributeName="x" values="94;94;533.2;533.2;94" keyTimes="0;0.6667;0.7517;0.97;1.0" dur="13.5s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.6667;0.7517;0.97;1.0" dur="13.5s" repeatCount="indefinite" calcMode="discrete"/>
+  </rect>
+  <text x="64" y="262" class="note" fill="#A9AFC8"><tspan fill="#F7C548">#</tspan> build till I build no more</text>
+</svg>
